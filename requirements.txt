@@ -1,0 +1,10 @@
+# RAG demo — local embeddings + Chroma; optional OpenAI / Ollama for answers
+streamlit>=1.28.0
+chromadb>=0.4.22
+sentence-transformers>=2.2.2
+torch  # CPU is fine for MiniLM
+pypdf>=4.0.0
+python-dotenv>=1.0.0
+openai>=1.12.0
+httpx>=0.26.0
+google-genai

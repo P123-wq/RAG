@@ -1,0 +1,12 @@
+fileignoreconfig:
+- filename: .env.example
+  checksum: 2e97c0063784af94b8259f02505c813085c93e89a89d835940b880074ad0bb57
+- filename: README.md
+  checksum: 44d14afd1055fdabbec5134a5be5b828429d95a0abb3a0f436d6591eac712aa6
+- filename: app.py
+  checksum: a640f15eff24268b6fbee10f289dc856937a6b51ca8f13c45c31b42918decb3d
+- filename: rag/llm.py
+  checksum: cf2d20a05e4765c6d703cfcab4ab36b74e76fcea97b014a2b3ce7db84d04fa2c
+- filename: sample_docs/product_overview.txt
+  checksum: 4bd01d86e1a365666d3accfce95e98ed17ba1c7fa77bab26489c058142a94d51
+version: "1.0"

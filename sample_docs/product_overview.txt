@@ -1,0 +1,18 @@
+Acme Analytics Platform — Internal Overview
+
+What it is
+Acme Analytics is a unified data platform for product and revenue teams. It ingests events from web and mobile SDKs, warehouses (Snowflake, BigQuery), and CRM exports, then serves metrics and cohort analysis in a single workspace.
+
+Core capabilities
+- Real-time event pipeline with at-least-once delivery and idempotent writes.
+- Metric definitions as code (YAML) with version history and approval workflow.
+- Cohort builder: behavioral filters, time windows, and export to email or Slack.
+
+Security & compliance
+Data is encrypted in transit (TLS 1.2+) and at rest (AES-256). We support SSO (SAML/OIDC), SCIM provisioning, and regional data residency (US-EAST, EU-WEST). SOC 2 Type II is in progress for Q3.
+
+Roadmap highlights
+Q2: self-serve SQL explorer with row-level security. Q3: anomaly detection on key metrics. Q4: embedded analytics SDK for customer-facing dashboards.
+
+Contact
+For architecture reviews, email platform@acme.internal.
